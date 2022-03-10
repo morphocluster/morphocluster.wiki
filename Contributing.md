@@ -1,0 +1,2 @@
+## Branches
+Development takes place on the `master` branch. The initial iteration of MorphoCluster will live on in the [`maintenance/0.1.x`](//github.com/morphocluster/morphocluster/tree/maintenance/0.1.x) branch.
